@@ -1,0 +1,9 @@
+/result/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
